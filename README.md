@@ -96,22 +96,7 @@ student-performance-analysis/
 
 ---
 
-## 🖼️ Visual Highlights
 
-<table>
-<tr>
-<td width="50%"><img src="images/gender_distribution.png" alt="Gender Distribution"></td>
-<td width="50%"><img src="images/test_prep_vs_scores.png" alt="Test Preparation vs Scores"></td>
-</tr>
-<tr>
-<td width="50%"><img src="images/parental_education_vs_math.png" alt="Parental Education vs Math Score"></td>
-<td width="50%"><img src="images/correlation_heatmap.png" alt="Score Correlation Heatmap"></td>
-</tr>
-</table>
-
-*Full set of visualizations — including box plots, outlier detection, and additional bivariate breakdowns — is available in the notebook.*
-
----
 
 ## 💡 Key Insights
 
